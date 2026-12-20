@@ -1,4 +1,5 @@
 'use strict';
+// Reader revision 2. Reinstall the empty page when the renderer changes.
 // This opt-in offline copy covers only the empty file reader. The original
 // greeting page, personal links and imported files never enter this cache.
 const page=new URL('./open.html',self.location.href);
